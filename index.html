@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1020" />
+    <title>Hanami Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Overlay and Sidebar -->
+    <div id="overlay" class="overlay" aria-hidden="true"></div>
+    <aside id="sidebar" class="sidebar" aria-hidden="true" aria-label="Menu điều hướng">
+      <div class="sidebar-header">
+        <div class="brand">
+          <span class="brand-logo" aria-hidden="true">🌸</span>
+          <span class="brand-name">Hanami</span>
+        </div>
+        <button id="closeSidebar" class="icon-btn ghost" aria-label="Đóng menu" title="Đóng">✕</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active"><span class="nav-ico">🏠</span><span>Tổng quan</span></a>
+        <a href="#" class="nav-item"><span class="nav-ico">📈</span><span>Thống kê</span></a>
+        <a href="#" class="nav-item"><span class="nav-ico">🗂️</span><span>Dự án</span></a>
+        <a href="#" class="nav-item"><span class="nav-ico">⚙️</span><span>Cài đặt</span></a>
+      </nav>
+    </aside>
+
+    <!-- Header -->
+    <header class="header glass">
+      <div class="header-left">
+        <button id="menuBtn" class="icon-btn" aria-label="Mở menu" title="Menu">
+          <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+      </div>
+      <div class="header-center">
+        <div class="coin-pill" title="Số dư HCOIN">
+          <span class="coin-ico" aria-hidden="true"></span>
+          <span class="coin-text"><strong>230</strong> HCOIN</span>
+        </div>
+      </div>
+      <div class="header-right">
+        <button class="icon-btn" aria-label="Cài đặt" title="Cài đặt">⚙️</button>
+        <button class="icon-btn" aria-label="Tài khoản" title="Tài khoản">👤</button>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="container">
+      <section class="hero">
+        <h1 class="title">Dashboard</h1>
+        <p class="subtitle">Chào mừng bạn đến với Hanami Website</p>
+      </section>
+
+      <section class="card neon">
+        <div class="section">
+          <div class="section-title">
+            <span class="chip pink">🌸</span>
+            <h2>Giới thiệu</h2>
+          </div>
+          <p>
+            “Chào mừng bạn đến với Hanami Website!
+            Đây là dự án cải tiến từ bot Discord của Hanami Nikata, nhằm mang đến một nền tảng web tiện lợi và đa năng hơn.”
+          </p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="section">
+          <div class="section-title">
+            <span class="chip pink">ℹ️</span>
+            <h2>Thông tin</h2>
+          </div>
+          <ul class="bullet">
+            <li>Website đang trong giai đoạn phát triển và hoàn thiện</li>
+            <li>Mình sẽ liên tục cập nhật để mang lại trải nghiệm tốt nhất</li>
+            <li>Mọi góp ý xin vui lòng liên hệ qua các kênh bên dưới</li>
+          </ul>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="section">
+          <div class="section-title">
+            <span class="chip pink">🔗</span>
+            <h2>Kết nối cộng đồng</h2>
+          </div>
+          <div class="social-grid">
+            <a class="social-btn" href="#" target="_blank" rel="noopener" aria-label="YouTube">
+              <span class="social-icon yt" aria-hidden="true"></span>
+              <span class="social-label">YouTube</span>
+            </a>
+            <a class="social-btn" href="#" target="_blank" rel="noopener" aria-label="Discord">
+              <span class="social-icon dc" aria-hidden="true"></span>
+              <span class="social-label">Discord</span>
+            </a>
+            <a class="social-btn" href="#" target="_blank" rel="noopener" aria-label="Facebook">
+              <span class="social-icon fb" aria-hidden="true"></span>
+              <span class="social-label">Facebook</span>
+            </a>
+            <a class="social-btn" href="#" target="_blank" rel="noopener" aria-label="TikTok 1">
+              <span class="social-icon tk" aria-hidden="true"></span>
+              <span class="social-label">TikTok 1</span>
+            </a>
+            <a class="social-btn" href="#" target="_blank" rel="noopener" aria-label="TikTok 2">
+              <span class="social-icon tk" aria-hidden="true"></span>
+              <span class="social-label">TikTok 2</span>
+            </a>
+            <a class="social-btn" href="#" target="_blank" rel="noopener" aria-label="Messenger">
+              <span class="social-icon ms" aria-hidden="true"></span>
+              <span class="social-label">Messenger</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Music Button -->
+    <button id="musicBtn" class="music-btn" aria-label="Phát nhạc nền" title="Nhạc nền">
+      <span class="icon">🎵</span>
+    </button>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
